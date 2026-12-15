@@ -1,0 +1,11 @@
+# 인증키 — 절대 GitHub 에 올리면 안 됨
+key.txt
+.streamlit/secrets.toml
+
+# 가상환경
+.venv/
+venv/
+
+# 파이썬 찌꺼기
+__pycache__/
+*.pyc
